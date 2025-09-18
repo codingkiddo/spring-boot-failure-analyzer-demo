@@ -1,0 +1,4 @@
+com/example/bootdiag/TenantBootChecks.class
+com/example/bootdiag/MissingTenantConfigFailureAnalyzer.class
+com/example/bootdiag/BootDiagApplication.class
+com/example/bootdiag/MissingTenantConfigException.class
